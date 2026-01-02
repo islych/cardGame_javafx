@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.myapp.controllers.GameController">
+    <top>
+        <HBox spacing="12">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <Label fx:id="lblAttempts" text="Attempts: 0" />
+            <Label fx:id="lblTime" text="Time: 0s" />
+        </HBox>
+    </top>
+    <center>
+        <StackPane styleClass="game-panel">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <GridPane fx:id="grid" hgap="8" vgap="8" />
+        </StackPane>
+    </center>
+    <bottom>
+        <HBox spacing="12" alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <Button fx:id="btnNew" text="New Game" onAction="#onNewGame" />
+            <Button fx:id="btnBack" text="Back" onAction="#onBack" />
+        </HBox>
+    </bottom>
+</BorderPane>
